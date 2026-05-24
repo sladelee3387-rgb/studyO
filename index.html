@@ -5,23 +5,50 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My AI Studio App</title>
     <style>
-        /* 화면 전체를 여백 없이 꽉 채우는 스타일 */
-        body, html {
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #0f172a;
+            color: #f8fafc;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
             margin: 0;
-            padding: 0;
-            height: 100%;
-            overflow: hidden;
-            background-color: #000;
+            text-align: center;
         }
-        /* AI 앱을 가득 채우는 액자 스타일 */
-        iframe {
-            width: 100%;
-            height: 100%;
-            border: none;
+        .container {
+            max-width: 500px;
+            padding: 40px;
+            background: #1e293b;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+        h1 { font-size: 2.2rem; margin-bottom: 15px; color: #38bdf8; }
+        p { color: #94a3b8; font-size: 1.1rem; margin-bottom: 30px; line-height: 1.6; }
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #38bdf8, #0369a1);
+            color: white;
+            padding: 15px 35px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 4px 15px rgba(56, 189, 248, 0.4);
+        }
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(56, 189, 248, 0.6);
         }
     </style>
 </head>
 <body>
-    <iframe src="https://ai.studio/apps/a33776cd-6be2-4610-ae4c-82e8fd3b0a11" allow="microphone; camera; clipboard-write"></iframe>
+    <div class="container">
+        <h1>나의 AI 프로젝트</h1>
+        <p>AI Studio로 제작한 스마트 어시스턴트입니다.<br>아래 버튼을 눌러 바로 확인해 보세요!</p>
+        <a href="https://ai.studio/apps/a33776cd-6be2-4610-ae4c-82e8fd3b0a11" target="_blank" class="btn">🚀 앱 실행하기</a>
+    </div>
 </body>
 </html>
